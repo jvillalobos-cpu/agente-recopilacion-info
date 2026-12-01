@@ -146,7 +146,7 @@ class ClaudeNewsProcessor:
             edition_date=today_str,
             frequency=frequency,
             target_audience=target_audience,
-            nota_principal=nota_principal_item,
+            nota_principal=[nota_principal_item] if nota_principal_item else [],
             competencia=competencia_items,
             sector_publico=sector_publico_items,
             ia_salud_laboratorios=ia_salud_items,

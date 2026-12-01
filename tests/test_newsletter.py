@@ -20,11 +20,11 @@ def test_newsletter_generation_flow():
 
     assert report.title == "Newsletter de Inteligencia de Mercado y Salud"
     assert report.is_verified_by_guardrails == True
-    assert report.nota_principal is not None
+    assert len(report.nota_principal) > 0
     assert len(report.resumen_ejecutivo) > 0
 
     renderer = NewsletterRenderer()
     html_output = renderer.render_html(report)
     assert "Inteligencia de Mercado" in html_output
-    assert report.nota_principal.title in html_output
+    assert report.nota_principal[0].title in html_output
     assert "Resumen ejecutivo" in html_output

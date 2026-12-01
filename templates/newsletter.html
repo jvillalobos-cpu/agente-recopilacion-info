@@ -418,21 +418,25 @@
       </div>
     </div>
 
-    <!-- [2] Nota Principal (ancho completo) -->
+    <!-- [2] Nota(s) Principal(es) (ancho completo; puede haber mas de una) -->
     <div class="block">
       <div class="section-label"><div class="section-icon icon-main">⚡</div><span class="text">Nota principal</span></div>
-      <div class="card accent-main">
-        {% if report.nota_principal %}
-        <div class="item-title">{{ report.nota_principal.title }}</div>
-        <div class="item-body">{{ report.nota_principal.content }}</div>
-        <div class="item-footer">
-          <span class="source-tag">{{ report.nota_principal.source_domain }}</span>
-          <a href="{{ report.nota_principal.url }}" target="_blank" class="item-link" style="color: var(--teal);">Ver nota &rarr;</a>
+      {% if report.nota_principal %}
+        {% for nota in report.nota_principal %}
+        <div class="card accent-main" {% if not loop.first %}style="margin-top: 14px;"{% endif %}>
+          <div class="item-title">{{ nota.title }}</div>
+          <div class="item-body">{{ nota.content }}</div>
+          <div class="item-footer">
+            <span class="source-tag">{{ nota.source_domain }}</span>
+            <a href="{{ nota.url }}" target="_blank" class="item-link" style="color: var(--teal);">Ver nota &rarr;</a>
+          </div>
         </div>
-        {% else %}
+        {% endfor %}
+      {% else %}
+      <div class="card accent-main">
         <p class="empty-note">Sin novedades registradas esta semana en esta categoría.</p>
-        {% endif %}
       </div>
+      {% endif %}
     </div>
 
     {% set flow_sections = [

@@ -42,10 +42,25 @@ for items in manual.values():
     for item in items:
         item.content = summarize_content(item.content, max_sentences=1, max_chars=180)
 
-# Nota principal: la de mayor score entre todas las categorias (o la unica marcada como tal)
-nota_principal = None
+# Nota principal: la de mayor score entre todas las categorias (o la unica marcada como tal),
+# mas las notas que el usuario pidio destacar explicitamente como principales tambien
+# (se sacan de su categoria de origen para no duplicarlas).
+PIN_AS_NOTA_PRINCIPAL_URLS = [
+    "https://www.mobihealthnews.com/news/apple-launches-research-study-openevidence",
+    "https://www.linkedin.com/posts/ahmx_asociaciaejnhealthtechmaezxico-ahmx-naaleens-activity-7533566389937266688-RZ4o",
+]
+
+nota_principal = []
 if manual.get("nota_principal"):
-    nota_principal = sorted(manual["nota_principal"], key=score_importance, reverse=True)[0]
+    nota_principal.append(sorted(manual["nota_principal"], key=score_importance, reverse=True)[0])
+
+for pin_url in PIN_AS_NOTA_PRINCIPAL_URLS:
+    for cat, items in manual.items():
+        match = next((item for item in items if item.url == pin_url), None)
+        if match:
+            manual[cat] = [item for item in items if item.url != pin_url]
+            nota_principal.append(match)
+            break
 
 def sort_desc(items):
     return sorted(items, key=lambda i: i.published_date or "", reverse=True)
@@ -60,8 +75,10 @@ def bullet(label, item):
     return ExecutiveBullet(text=f"**{label}**: {item.title}.", url=item.url, source_domain=item.source_domain)
 
 bullets = []
-if nota_principal:
-    bullets.append(bullet("Consolidación global del sector", nota_principal))
+nota_principal_labels = ["Consolidación global del sector", "Innovación en IA y salud digital", "Nuevo actor en salud digital"]
+for i, nota in enumerate(nota_principal):
+    label = nota_principal_labels[i] if i < len(nota_principal_labels) else "Nota destacada"
+    bullets.append(bullet(label, nota))
 if competencia:
     bullets.append(bullet("Movimiento directo de competencia", competencia[0]))
 if sector_publico:
@@ -91,7 +108,7 @@ report = NewsletterReport(
 renderer = NewsletterRenderer()
 out = renderer.save_html_preview(report, "output/reporte_ampliado.html")
 print("OK ->", out)
-print(f"nota_principal: {'si' if nota_principal else 'NO'}")
+print(f"nota_principal: {len(nota_principal)}")
 print(f"competencia: {len(competencia)}")
 print(f"sector_publico: {len(sector_publico)}")
 print(f"ia_salud_laboratorios: {len(ia_salud_laboratorios)}")

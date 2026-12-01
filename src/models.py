@@ -40,7 +40,7 @@ class NewsletterReport(BaseModel):
     frequency: str = Field("Semanal", description="Frecuencia del reporte: Semanal o Mensual")
     target_audience: str = Field("DPE", description="Audiencia objetivo: DPE, Departamentos o DG")
 
-    nota_principal: Optional[NewsItem] = None
+    nota_principal: List[NewsItem] = Field(default_factory=list)
     competencia: List[NewsItem] = Field(default_factory=list)
     sector_publico: List[NewsItem] = Field(default_factory=list)
     ia_salud_laboratorios: List[NewsItem] = Field(default_factory=list)
