@@ -847,6 +847,17 @@
       "source_domain": "linkedin.com",
       "category": "canales_informacion",
       "published_date": "2026-12-01"
+    },
+    {
+      "entity_name": "INEFAM",
+      "entity_type": "fuente_curada",
+      "platform": "LinkedIn / Sumédico.com",
+      "title": "Analisis INEFAM: consultorios SUS como competencia o complemento de la farmacia privada",
+      "content": "Enrique Martinez Moreno (INEFAM) publico en Sumedico.com un analisis sobre los 12,468 consultorios del Servicio Universal de Salud (6,000 en la primera fase desde enero 2027): el 48.8% de las piezas de medicamento en Mexico se vende en farmacias Similares e independientes, los hogares gastan 14 mil millones al año en salud, y el analisis concluye que el SUS sera competencia directa en zonas rurales y padecimientos cronicos sencillos, pero complemento en tratamientos fuera del cuadro basico y cuando hay desabasto.",
+      "url": "https://lnkd.in/p/ggvpgHGa",
+      "source_domain": "lnkd.in",
+      "category": "competencia",
+      "published_date": "2026-11-27"
     }
   ]
 }
