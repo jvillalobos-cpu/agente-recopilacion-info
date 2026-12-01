@@ -8,12 +8,19 @@ from src.newsletter.renderer import NewsletterRenderer
 from src.processor.claude_synthesizer import format_date_es, score_importance, summarize_content
 from src.collector.recency_filter import filter_items_in_current_month
 
+# Permite fijar el mes de corte explicitamente (ej. "2026-11-30" para cerrar la
+# edicion de noviembre aunque ya haya iniciado diciembre) en vez de usar la
+# fecha real de hoy, que de otro modo saltaria el filtro al mes en curso.
+reference_date = datetime.date.today()
+if len(sys.argv) > 1:
+    reference_date = datetime.date.fromisoformat(sys.argv[1])
+
 manual = ManualCurationCollector().fetch_curated_posts()
 gemini = GeminiDataCollector()  # sin API key -> mock, solo para nota_principal de referencia si falta
 
 # Solo notas del mes calendario en curso: lo que ya salio en la edicion del mes
 # pasado no debe repetirse, aunque siga dentro de una ventana movil de dias.
-manual = {cat: filter_items_in_current_month(items) for cat, items in manual.items()}
+manual = {cat: filter_items_in_current_month(items, reference_date=reference_date) for cat, items in manual.items()}
 
 # Resumen de una sola idea principal por nota: la tarjeta debe leerse como
 # resumen ejecutivo (idea clave + palabras clave), no como el cuerpo completo.
@@ -52,7 +59,7 @@ if sector_privado:
 
 report = NewsletterReport(
     title="Newsletter de Inteligencia de Mercado y Salud",
-    edition_date=format_date_es(datetime.date.today()),
+    edition_date=format_date_es(reference_date),
     frequency="Mensual",
     target_audience="DG",
     nota_principal=nota_principal,
