@@ -15,12 +15,26 @@ reference_date = datetime.date.today()
 if len(sys.argv) > 1:
     reference_date = datetime.date.fromisoformat(sys.argv[1])
 
+# Excepciones editoriales explicitas: notas que, aunque su published_date real
+# caiga fuera del mes de corte, el usuario pidio incluir igual por su relevancia.
+# La fecha mostrada en la tarjeta sigue siendo la real (no se falsea), solo se
+# salta el filtro de mes para esa URL puntual.
+FORCE_INCLUDE_URLS = {
+    "https://www.linkedin.com/posts/ahmx_asociaciaejnhealthtechmaezxico-ahmx-naaleens-activity-7533566389937266688-RZ4o",
+}
+
 manual = ManualCurationCollector().fetch_curated_posts()
 gemini = GeminiDataCollector()  # sin API key -> mock, solo para nota_principal de referencia si falta
 
 # Solo notas del mes calendario en curso: lo que ya salio en la edicion del mes
 # pasado no debe repetirse, aunque siga dentro de una ventana movil de dias.
-manual = {cat: filter_items_in_current_month(items, reference_date=reference_date) for cat, items in manual.items()}
+manual = {
+    cat: filter_items_in_current_month(
+        [item for item in items if item.url not in FORCE_INCLUDE_URLS],
+        reference_date=reference_date,
+    ) + [item for item in items if item.url in FORCE_INCLUDE_URLS]
+    for cat, items in manual.items()
+}
 
 # Resumen de una sola idea principal por nota: la tarjeta debe leerse como
 # resumen ejecutivo (idea clave + palabras clave), no como el cuerpo completo.
