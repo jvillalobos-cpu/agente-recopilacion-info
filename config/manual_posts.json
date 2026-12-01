@@ -836,6 +836,17 @@
       "source_domain": "expansion.mx",
       "category": "sector_publico_salud",
       "published_date": "2026-11-11"
+    },
+    {
+      "entity_name": "Asociación HealthTech México",
+      "entity_type": "asociacion_monitoreada",
+      "platform": "LinkedIn",
+      "title": "HealthTech México da la bienvenida a Naaleens, red social de salud con perfiles verificados y expediente clinico",
+      "content": "La Asociacion HealthTech Mexico dio la bienvenida a Naaleens a su Hub de innovacion en salud; Naaleens es una red social especializada en salud con contenido en video y perfiles con credenciales verificadas, que integra herramientas digitales como expediente clinico electronico, agenda, recetas y videoconsultas para profesionales de la salud.",
+      "url": "https://www.linkedin.com/posts/ahmx_asociaciaejnhealthtechmaezxico-ahmx-naaleens-activity-7533566389937266688-RZ4o",
+      "source_domain": "linkedin.com",
+      "category": "canales_informacion",
+      "published_date": "2026-12-01"
     }
   ]
 }
