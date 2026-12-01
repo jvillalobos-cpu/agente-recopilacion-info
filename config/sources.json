@@ -82,7 +82,8 @@
     "heraldobinario.com.mx",
     "emol.com",
     "mobihealthnews.com",
-    "eluniversal.com.mx"
+    "eluniversal.com.mx",
+    "defensamedicolegal.com.mx"
   ],
   "sources_by_tier": {
     "macro_internacional": [
@@ -99,7 +100,8 @@
       { "name": "NICE (National Institute for Health and Care Excellence, UK)", "domain": "nice.org.uk" },
       { "name": "The New York Times", "domain": "nytimes.com" },
       { "name": "Fierce Healthcare", "domain": "fiercehealthcare.com" },
-      { "name": "El Universal", "domain": "eluniversal.com.mx" }
+      { "name": "El Universal", "domain": "eluniversal.com.mx" },
+      { "name": "DML Defensa Médico Legal", "domain": "defensamedicolegal.com.mx" }
     ],
     "nacional_mexico": [
       { "name": "Presidencia de la República (versión estenográfica de la mañanera; bloque de salud/IMSS/ISSSTE/IMSS-Bienestar, habitualmente los martes)", "domain": "gob.mx" },
