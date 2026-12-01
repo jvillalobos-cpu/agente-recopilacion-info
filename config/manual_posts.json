@@ -814,6 +814,28 @@
       "source_domain": "gob.mx",
       "category": "sector_publico_salud",
       "published_date": "2026-11-24"
+    },
+    {
+      "entity_name": "Presidencia de la República",
+      "entity_type": "fuente_curada",
+      "platform": "Versión estenográfica (mañanera)",
+      "title": "Balance de 8 años de la 4T: avances en infraestructura hospitalaria, obesidad infantil y consultas de especialidad",
+      "content": "En el balance de 8 años de la 4T presentado el 1 de diciembre de 2026, la Presidencia reporto 6,700 camas hospitalarias construidas entre 2019 y 2026 (frente a 6,000 entre 1983 y 2018), una proyeccion de 31.7 millones de consultas de especialidad al cierre de 2026, y el descenso de Mexico del 1er al 8vo lugar mundial en obesidad infantil.",
+      "url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-01-de-diciembre-de-2026?idiom=es",
+      "source_domain": "gob.mx",
+      "category": "sector_publico_salud",
+      "published_date": "2026-12-01"
+    },
+    {
+      "entity_name": "IMSS-Bienestar",
+      "entity_type": "fuente_curada",
+      "platform": "Cobertura de prensa",
+      "title": "IMSS-Bienestar tendra laboratorio gratuito en sus 8,200 centros de salud de primer nivel",
+      "content": "El director general de IMSS-Bienestar, Alejandro Svarch, anuncio el 11 de noviembre de 2026 que cada uno de los 8,200 centros de atencion del programa Laboratorio en tu Clinica contara con laboratorio clinico gratuito, lo que segun el convertira a Mexico en la red de laboratorios clinicos de primer nivel mas grande de America Latina.",
+      "url": "https://politica.expansion.mx/mexico/2026/11/11/laboratorios-gratuitos-clinicas-imss-bienestar",
+      "source_domain": "expansion.mx",
+      "category": "sector_publico_salud",
+      "published_date": "2026-11-11"
     }
   ]
 }
