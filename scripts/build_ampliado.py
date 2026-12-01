@@ -21,6 +21,7 @@ if len(sys.argv) > 1:
 # salta el filtro de mes para esa URL puntual.
 FORCE_INCLUDE_URLS = {
     "https://www.linkedin.com/posts/ahmx_asociaciaejnhealthtechmaezxico-ahmx-naaleens-activity-7533566389937266688-RZ4o",
+    "https://www.eluniversal.com.mx/nacion/diputados-avalan-en-comision-reforma-para-regular-seguros-de-gastos-medicos-mayores-pasa-al-pleno/",
 }
 
 manual = ManualCurationCollector().fetch_curated_posts()
