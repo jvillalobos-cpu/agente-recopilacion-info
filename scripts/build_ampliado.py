@@ -23,6 +23,7 @@ FORCE_INCLUDE_URLS = {
     "https://www.linkedin.com/posts/ahmx_asociaciaejnhealthtechmaezxico-ahmx-naaleens-activity-7533566389937266688-RZ4o",
     "https://www.eluniversal.com.mx/nacion/diputados-avalan-en-comision-reforma-para-regular-seguros-de-gastos-medicos-mayores-pasa-al-pleno/",
     "https://www.defensamedicolegal.com.mx/post/salud-digna-abrir%C3%A1-14-nuevas-cl%C3%ADnicas-en-m%C3%A9xico-qu%C3%A9-se-sabe-del-proyecto",
+    "https://lnkd.in/p/gGz-Qdcz",
 }
 
 manual = ManualCurationCollector().fetch_curated_posts()
