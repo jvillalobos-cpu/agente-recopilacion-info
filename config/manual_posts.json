@@ -957,6 +957,39 @@
       "source_domain": "lnkd.in",
       "category": "canales_informacion",
       "published_date": "2026-12-19"
+    },
+    {
+      "entity_name": "Google",
+      "entity_type": "fuente_curada",
+      "platform": "Blog oficial",
+      "title": "Google lanza MedGemma 2, su modelo abierto mas avanzado de IA para salud",
+      "content": "Google lanzo el 3 de diciembre de 2026 MedGemma 2, construido sobre Gemma 4, un modelo abierto que va mas alla de responder preguntas y permite consultar historiales clinicos via FHIR, generar consultas SQL, buscar en PubMed y protocolos hospitalarios citando fuentes exactas; disponible en dos tamaños (26B MoE para servidor y E4B para telefonos/tablets funcionando 100% offline), con supervision clinica como principio de diseño.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "source_domain": "blog.google",
+      "category": "ia_salud_laboratorios",
+      "published_date": "2026-12-03"
+    },
+    {
+      "entity_name": "Google",
+      "entity_type": "fuente_curada",
+      "platform": "Blog oficial",
+      "title": "Google presenta EmbeddingGemma for Biomedicine, modelo abierto que unifica imagenes medicas, texto clinico y datos de celula unica",
+      "content": "Google DeepMind lanzo el 17 de diciembre de 2026 EmbeddingGemma for Biomedicine (740M parametros, parte de la coleccion Health AI Developer Foundations), que unifica imagenes medicas, texto clinico y datos de expresion genica de celula unica en un mismo espacio de embeddings para busqueda, clasificacion y aplicaciones agenticas offline; Google reporta que supera a los modelos base en 32 de 33 benchmarks biomedicos principales, incluyendo mejoras al combinarse con MedGemma 2 en tareas de RAG clinico.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source_domain": "blog.google",
+      "category": "ia_salud_laboratorios",
+      "published_date": "2026-12-17"
+    },
+    {
+      "entity_name": "Salud Digna",
+      "entity_type": "competidor",
+      "platform": "LinkedIn",
+      "title": "Salud Digna digitaliza entrega de resultados de rayos X, tomografia, mastografia y resonancia magnetica",
+      "content": "Salud Digna anuncio un nuevo paso en su transformacion digital: notificacion oportuna al concluir el procesamiento de estudios de rayos X, tomografia, mastografia y resonancia magnetica, acceso multiplataforma desde cualquier dispositivo e intercambio agil y controlado de la informacion, vigente del 1 de noviembre al 31 de diciembre de 2026 en clinicas participantes.",
+      "url": "https://lnkd.in/p/dX4pfHKR",
+      "source_domain": "lnkd.in",
+      "category": "competencia",
+      "published_date": "2026-12-18"
     }
   ]
 }
