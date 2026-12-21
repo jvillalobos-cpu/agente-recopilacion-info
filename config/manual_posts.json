@@ -935,6 +935,17 @@
       "source_domain": "instagram.com",
       "category": "competencia",
       "published_date": "2026-12-14"
+    },
+    {
+      "entity_name": "OPS/PAHO",
+      "entity_type": "fuente_curada",
+      "platform": "Comunicado oficial",
+      "title": "OPS: impulsar la IA para la salud requiere colaboracion mundial, no solo tecnologia",
+      "content": "La OPS/OMS publico el 7 de diciembre de 2026 los resultados de la tercera reunion anual de la Iniciativa Mundial sobre IA para la Salud (GI-AI4H, UIT-OMS-OMPI), celebrada en Hangzhou, China (16-18 sept 2026) con mas de 700 participantes de 41 paises. Una convocatoria mundial recibio 121 propuestas de mas de 80 paises; China reporto diagnostico asistido por IA en mas de 900 condados de 28 provincias. El Dr. Alain Labrique (OMS) pidio supervision humana proporcional al riesgo y rediseñar flujos de trabajo clinicos en vez de solo añadir tecnologia, citando tambien la guia conjunta UIT-OMS-OMPI sobre innovacion en IA de salud y propiedad intelectual (julio 2026).",
+      "url": "https://www.paho.org/es/noticias/14-12-2026-impulsar-inteligencia-artificial-para-salud-innovacion-al-impacto-mediante",
+      "source_domain": "paho.org",
+      "category": "ia_salud_laboratorios",
+      "published_date": "2026-12-07"
     }
   ]
 }
