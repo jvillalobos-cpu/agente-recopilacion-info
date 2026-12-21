@@ -913,6 +913,17 @@
       "source_domain": "zetatijuana.com",
       "category": "sector_publico_salud",
       "published_date": "2026-12-10"
+    },
+    {
+      "entity_name": "Farmacias Similares",
+      "entity_type": "fuente_curada",
+      "platform": "Cobertura de prensa",
+      "title": "Grupo Dr. Simi invertira ~1,000 MDP en cuarta planta farmaceutica en Chalco para triplicar produccion",
+      "content": "El grupo del Dr. Simi coloco el 17 de diciembre de 2026 la primera piedra de su cuarta planta farmaceutica (Laboratorios Best) en Chalco, Estado de Mexico, con una inversion de casi 1,000 millones de pesos para triplicar su capacidad de produccion ante el crecimiento de Farmacias Similares; la primera etapa (2027-2029) sera una planta de solidos para tabletas y capsulas, con miras a evaluar exportaciones a EE.UU.",
+      "url": "https://expansion.mx/empresas/2026/12/17/dr-simi-inversion-planta-chalco",
+      "source_domain": "expansion.mx",
+      "category": "competencia",
+      "published_date": "2026-12-17"
     }
   ]
 }
