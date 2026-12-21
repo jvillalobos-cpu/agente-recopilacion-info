@@ -880,6 +880,39 @@
       "source_domain": "lnkd.in",
       "category": "sector_publico_salud",
       "published_date": "2026-12-04"
+    },
+    {
+      "entity_name": "Abbott Laboratories",
+      "entity_type": "fuente_curada",
+      "platform": "Cobertura de prensa",
+      "title": "COFEPRIS alerta por venta ilegal de tres dispositivos cardiovasculares de Abbott (incluido XIENCE PRO)",
+      "content": "COFEPRIS emitio el 14 de diciembre de 2026 una alerta sanitaria por la venta ilegal en Mexico de tres dispositivos medicos de Abbott (HI-TORQUE WHISPER EXTRA SUPPORT, NC TREK NEO y el stent XIENCE PRO), usados en procedimientos arteriales y cardiovasculares; la autoridad confirmo que son productos autenticos pero sin registro sanitario valido para su venta en el pais, por lo que pidio no adquirirlos ni usarlos.",
+      "url": "https://www.publimetro.com.mx/nacional/2026/12/14/cofepris-alerta-venta-ilegal-dispositivos-medicos-abbott/",
+      "source_domain": "publimetro.com.mx",
+      "category": "competencia",
+      "published_date": "2026-12-14"
+    },
+    {
+      "entity_name": "ISSSTE",
+      "entity_type": "fuente_curada",
+      "platform": "Cobertura de prensa",
+      "title": "ISSSTE reporta 47% de avance en su plan de renovacion de 120 dias",
+      "content": "El director del ISSSTE, Marti Batres, informo el 8 de diciembre de 2026 un avance general de 47% en las 12 acciones de su plan de renovacion de 120 dias, con la construccion de 100 consultorios del Servicio Universal de Salud en 52% de avance y 26 salas de urgencias ya remodeladas.",
+      "url": "https://www.cronica.com.mx/nacional/2026/12/08/issste-reporta-47-de-avance-en-su-plan-de-renovacion-de-120-dias/",
+      "source_domain": "cronica.com.mx",
+      "category": "sector_publico_salud",
+      "published_date": "2026-12-08"
+    },
+    {
+      "entity_name": "Secretaría de Salud de Baja California",
+      "entity_type": "fuente_curada",
+      "platform": "Cobertura de prensa",
+      "title": "Tijuana concentra la mitad de los casos de VIH en Baja California",
+      "content": "Un reporte de Zeta Tijuana del 10 de diciembre de 2026 indica que Tijuana se mantiene como el municipio de Baja California con mayor numero de casos de VIH, concentrando aproximadamente la mitad de las personas que viven con este padecimiento en el estado.",
+      "url": "https://zetatijuana.com/2026/12/tijuana-concentra-la-mitad-de-los-casos-de-vih-en-bc/",
+      "source_domain": "zetatijuana.com",
+      "category": "sector_publico_salud",
+      "published_date": "2026-12-10"
     }
   ]
 }
