@@ -990,6 +990,17 @@
       "source_domain": "lnkd.in",
       "category": "competencia",
       "published_date": "2026-12-18"
+    },
+    {
+      "entity_name": "AMIS (Asociación Mexicana de Instituciones de Seguros)",
+      "entity_type": "fuente_curada",
+      "platform": "Cobertura de prensa",
+      "title": "Gasto de aseguradoras en atencion medica crece 15% en Mexico ante inflacion medica de doble digito",
+      "content": "El Imparcial reporto el 12 de diciembre de 2026 que las aseguradoras pagaron 102,092 millones de pesos por siniestros de gastos medicos, un incremento de 15% (nota: el titular original menciona 86%, cifra que el propio cuerpo de la nota no sostiene), en medio de una inflacion medica privada de doble digito (AMIS estimo 12-14% para 2026) que las aseguradoras atribuyen a alzas constantes e injustificadas de precios en hospitales privados.",
+      "url": "https://www.elimparcial.com/mexico/2026/12/12/aumenta-86-el-gasto-de-aseguradoras-por-atencion-medica-en-mexico/",
+      "source_domain": "elimparcial.com",
+      "category": "sector_privado_salud",
+      "published_date": "2026-12-12"
     }
   ]
 }
