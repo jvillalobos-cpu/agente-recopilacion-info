@@ -18,13 +18,17 @@ if len(sys.argv) > 1:
 # Excepciones editoriales explicitas: notas que, aunque su published_date real
 # caiga fuera del mes de corte, el usuario pidio incluir igual por su relevancia.
 # La fecha mostrada en la tarjeta sigue siendo la real (no se falsea), solo se
-# salta el filtro de mes para esa URL puntual.
-FORCE_INCLUDE_URLS = {
-    "https://www.linkedin.com/posts/ahmx_asociaciaejnhealthtechmaezxico-ahmx-naaleens-activity-7533566389937266688-RZ4o",
-    "https://www.eluniversal.com.mx/nacion/diputados-avalan-en-comision-reforma-para-regular-seguros-de-gastos-medicos-mayores-pasa-al-pleno/",
-    "https://www.defensamedicolegal.com.mx/post/salud-digna-abrir%C3%A1-14-nuevas-cl%C3%ADnicas-en-m%C3%A9xico-qu%C3%A9-se-sabe-del-proyecto",
-    "https://lnkd.in/p/gGz-Qdcz",
-}
+# salta el filtro de mes para esa URL puntual. Estas excepciones son propias de
+# la edicion de NOVIEMBRE (es cuando se pidieron) y no deben aplicarse a otras
+# ediciones (ej. diciembre), donde esas mismas notas ya caen en su mes real.
+FORCE_INCLUDE_URLS = set()
+if reference_date.year == 2026 and reference_date.month == 11:
+    FORCE_INCLUDE_URLS = {
+        "https://www.linkedin.com/posts/ahmx_asociaciaejnhealthtechmaezxico-ahmx-naaleens-activity-7533566389937266688-RZ4o",
+        "https://www.eluniversal.com.mx/nacion/diputados-avalan-en-comision-reforma-para-regular-seguros-de-gastos-medicos-mayores-pasa-al-pleno/",
+        "https://www.defensamedicolegal.com.mx/post/salud-digna-abrir%C3%A1-14-nuevas-cl%C3%ADnicas-en-m%C3%A9xico-qu%C3%A9-se-sabe-del-proyecto",
+        "https://lnkd.in/p/gGz-Qdcz",
+    }
 
 manual = ManualCurationCollector().fetch_curated_posts()
 gemini = GeminiDataCollector()  # sin API key -> mock, solo para nota_principal de referencia si falta
@@ -47,11 +51,14 @@ for items in manual.values():
 
 # Nota principal: la de mayor score entre todas las categorias (o la unica marcada como tal),
 # mas las notas que el usuario pidio destacar explicitamente como principales tambien
-# (se sacan de su categoria de origen para no duplicarlas).
-PIN_AS_NOTA_PRINCIPAL_URLS = [
-    "https://www.mobihealthnews.com/news/apple-launches-research-study-openevidence",
-    "https://www.linkedin.com/posts/ahmx_asociaciaejnhealthtechmaezxico-ahmx-naaleens-activity-7533566389937266688-RZ4o",
-]
+# (se sacan de su categoria de origen para no duplicarlas). Al igual que arriba,
+# este pin fue pedido especificamente para la edicion de noviembre.
+PIN_AS_NOTA_PRINCIPAL_URLS = []
+if reference_date.year == 2026 and reference_date.month == 11:
+    PIN_AS_NOTA_PRINCIPAL_URLS = [
+        "https://www.mobihealthnews.com/news/apple-launches-research-study-openevidence",
+        "https://www.linkedin.com/posts/ahmx_asociaciaejnhealthtechmaezxico-ahmx-naaleens-activity-7533566389937266688-RZ4o",
+    ]
 
 nota_principal = []
 if manual.get("nota_principal"):
@@ -64,6 +71,16 @@ for pin_url in PIN_AS_NOTA_PRINCIPAL_URLS:
             manual[cat] = [item for item in items if item.url != pin_url]
             nota_principal.append(match)
             break
+
+# Respaldo: si ninguna nota quedo marcada explicitamente como "nota_principal"
+# en los datos, se promueve la de mayor relevancia estrategica entre todas las
+# categorias (se saca de su categoria de origen para no duplicarla).
+if not nota_principal:
+    all_items = [(cat, item) for cat, items in manual.items() for item in items]
+    if all_items:
+        best_cat, best_item = max(all_items, key=lambda ci: score_importance(ci[1]))
+        manual[best_cat] = [item for item in manual[best_cat] if item.url != best_item.url]
+        nota_principal.append(best_item)
 
 def sort_desc(items):
     return sorted(items, key=lambda i: i.published_date or "", reverse=True)

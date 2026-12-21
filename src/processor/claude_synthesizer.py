@@ -41,6 +41,15 @@ def format_date_es(date: datetime.date) -> str:
     return f"{date.day} de {MESES_ES[date.month - 1]}, {date.year}"
 
 
+# Abreviaturas comunes que no deben tratarse como fin de oracion al dividir
+# el texto por ". " (de lo contrario "Dr. Simi" o "EE.UU." cortan la nota a
+# la mitad).
+_NON_SENTENCE_ENDINGS = (
+    "dr", "dra", "sr", "sra", "srita", "lic", "ing", "mtro", "mtra",
+    "etc", "no", "núm", "num", "art", "ee.uu", "vs", "cd", "av", "blvd",
+)
+
+
 def summarize_content(content: str, max_sentences: int = 1, max_chars: int = 180) -> str:
     """
     Reduce el contenido de una nota a su idea principal: toma solo las
@@ -49,7 +58,21 @@ def summarize_content(content: str, max_sentences: int = 1, max_chars: int = 180
     resumen y no como el cuerpo completo de la noticia.
     """
     text = content.strip()
-    sentences = [s.strip() for s in text.split(". ") if s.strip()]
+    raw_parts = text.split(". ")
+
+    sentences = []
+    buffer = ""
+    for part in raw_parts:
+        buffer = f"{buffer}. {part}" if buffer else part
+        last_word = buffer.rstrip(".").split()[-1].lower() if buffer.split() else ""
+        if last_word in _NON_SENTENCE_ENDINGS:
+            continue
+        sentences.append(buffer.strip())
+        buffer = ""
+    if buffer:
+        sentences.append(buffer.strip())
+    sentences = [s for s in sentences if s]
+
     summary = ". ".join(sentences[:max_sentences])
     if not summary.endswith("."):
         summary += "."
