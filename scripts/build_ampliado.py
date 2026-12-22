@@ -59,6 +59,10 @@ if reference_date.year == 2026 and reference_date.month == 11:
         "https://www.mobihealthnews.com/news/apple-launches-research-study-openevidence",
         "https://www.linkedin.com/posts/ahmx_asociaciaejnhealthtechmaezxico-ahmx-naaleens-activity-7533566389937266688-RZ4o",
     ]
+elif reference_date.year == 2026 and reference_date.month == 12:
+    PIN_AS_NOTA_PRINCIPAL_URLS = [
+        "https://lnkd.in/p/gGz-Qdcz",
+    ]
 
 nota_principal = []
 if manual.get("nota_principal"):
