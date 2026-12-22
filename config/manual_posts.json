@@ -1056,6 +1056,28 @@
       "source_domain": "paho.org",
       "category": "ia_salud_laboratorios",
       "published_date": "2026-12-14"
+    },
+    {
+      "entity_name": "Quest Diagnostics",
+      "entity_type": "fuente_curada",
+      "platform": "Comunicado oficial",
+      "title": "Quest Diagnostics integra resultados de laboratorio con Health in ChatGPT (OpenAI)",
+      "content": "Quest Diagnostics anuncio el 10 de diciembre de 2026 una colaboracion con OpenAI que permite a usuarios de EE.UU. conectar sus datos de laboratorio con Health in ChatGPT para entender resultados, dar seguimiento a cambios y agendar una toma de muestra en alguno de sus ~2,000 centros de atencion directamente desde ChatGPT; disponible para usuarios Free, Go, Plus y Pro en EE.UU., con la politica de que los resultados no se usan para entrenar modelos de lenguaje.",
+      "url": "https://www.questdiagnostics.com/patients/blog/articles/want-a-clearer-understanding-of-your-lab-results.html",
+      "source_domain": "questdiagnostics.com",
+      "category": "ia_salud_laboratorios",
+      "published_date": "2026-12-10"
+    },
+    {
+      "entity_name": "Secretaría de Salud",
+      "entity_type": "fuente_curada",
+      "platform": "Panorama Epidemiológico",
+      "title": "Dengue acumula 12,834 casos en Mexico, presente en 30 entidades",
+      "content": "El Panorama Epidemiologico de Dengue de la Secretaria de Salud reporto el 13 de diciembre de 2026 un acumulado nacional de 12,834 casos en 2026 (588 nuevos en una semana), con el virus presente en 30 entidades (todas salvo Tlaxcala y Ciudad de Mexico); cinco estados concentran 63% de las infecciones, encabezados por Sonora con 3,405 casos.",
+      "url": "https://www.unotv.com/salud/dengue-suma-588-casos-en-una-semana-ve-estados-con-mas-contagios/",
+      "source_domain": "unotv.com",
+      "category": "sector_publico_salud",
+      "published_date": "2026-12-13"
     }
   ]
 }
