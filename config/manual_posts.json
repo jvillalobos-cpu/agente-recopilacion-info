@@ -1034,6 +1034,28 @@
       "source_domain": "gob.mx",
       "category": "sector_publico_salud",
       "published_date": "2026-12-15"
+    },
+    {
+      "entity_name": "Baxter",
+      "entity_type": "fuente_curada",
+      "platform": "Cobertura de prensa",
+      "title": "COFEPRIS alerta por robo de producto Baxter para terapia de reemplazo renal (PrismaSATE)",
+      "content": "COFEPRIS emitio un aviso de riesgo el 17 de diciembre de 2026 por el robo de tres lotes de PrismaSATE BGK 4/2.5 (solucion esteril de Baxter para terapia de reemplazo renal), ocurrido en la autopista Monterrey-Nuevo Laredo; los lotes estaban destinados al mercado de EE.UU. y no tienen autorizacion para comercializarse en Mexico, por lo que la autoridad pidio denunciar cualquier punto de venta del producto.",
+      "url": "https://www.unotv.com/salud/cofepris-alerta-por-robo-de-producto-para-terapia-de-reemplazo-renal-cuidado-con-estos-tres-lotes/",
+      "source_domain": "unotv.com",
+      "category": "competencia",
+      "published_date": "2026-12-17"
+    },
+    {
+      "entity_name": "OPS/PAHO",
+      "entity_type": "fuente_curada",
+      "platform": "Comunicado oficial",
+      "title": "OPS destaca el papel de la IA y la salud digital para fortalecer la soberania sanitaria en Mexico",
+      "content": "La OPS participo el 14 de diciembre de 2026 en el Simposio Cientifico Internacional SoberanIA 2026, organizado por el ISSSTE en Cuernavaca, Morelos; el Dr. Walter Curioso Vilchez (consultor internacional de la OPS en sistemas de informacion y salud digital) dicto la conferencia magistral, enfatizando gobernanza de datos, interoperabilidad y fortalecimiento de capacidades institucionales para una transformacion digital segura y centrada en las personas, y presento marcos y herramientas de la OPS para integrar la IA en salud publica de forma etica.",
+      "url": "https://www.paho.org/es/noticias/14-12-2026-mexico-ops-destaca-papel-inteligencia-artificial-salud-digital-para-fortalecer",
+      "source_domain": "paho.org",
+      "category": "ia_salud_laboratorios",
+      "published_date": "2026-12-14"
     }
   ]
 }

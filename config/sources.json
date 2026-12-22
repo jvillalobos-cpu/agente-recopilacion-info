@@ -85,7 +85,8 @@
     "eluniversal.com.mx",
     "defensamedicolegal.com.mx",
     "cronica.com.mx",
-    "publimetro.com.mx"
+    "publimetro.com.mx",
+    "unotv.com"
   ],
   "sources_by_tier": {
     "macro_internacional": [
@@ -105,7 +106,8 @@
       { "name": "El Universal", "domain": "eluniversal.com.mx" },
       { "name": "DML Defensa Médico Legal", "domain": "defensamedicolegal.com.mx" },
       { "name": "La Crónica de Hoy", "domain": "cronica.com.mx" },
-      { "name": "Publimetro México", "domain": "publimetro.com.mx" }
+      { "name": "Publimetro México", "domain": "publimetro.com.mx" },
+      { "name": "UnoTV", "domain": "unotv.com" }
     ],
     "nacional_mexico": [
       { "name": "Presidencia de la República (versión estenográfica de la mañanera; bloque de salud/IMSS/ISSSTE/IMSS-Bienestar, habitualmente los martes)", "domain": "gob.mx" },
