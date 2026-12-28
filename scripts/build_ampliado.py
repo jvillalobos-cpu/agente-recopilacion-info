@@ -103,10 +103,22 @@ nota_principal_labels = ["Consolidación global del sector", "Innovación en IA 
 for i, nota in enumerate(nota_principal):
     label = nota_principal_labels[i] if i < len(nota_principal_labels) else "Nota destacada"
     bullets.append(bullet(label, nota))
-if competencia:
-    bullets.append(bullet("Movimiento directo de competencia", competencia[0]))
-if sector_publico:
-    bullets.append(bullet("Agenda regulatoria", sector_publico[0]))
+
+# Notas que el usuario pidio explicitamente destacar en el resumen ejecutivo,
+# ademas de las automaticas (no se sacan de su categoria de origen).
+FORCE_BULLET_URLS = [
+    ("https://lnkd.in/p/dX4pfHKR", "Movimiento directo de competencia"),
+    ("https://www.instagram.com/share/EOYDv5vjC", "Expansión de competencia local"),
+    ("https://www.eluniversal.com.mx/nacion/diputados-avalan-en-comision-reforma-para-regular-seguros-de-gastos-medicos-mayores-pasa-al-pleno/", "Agenda regulatoria"),
+]
+all_items_flat = [item for items in manual.values() for item in items]
+used_urls = {n.url for n in nota_principal}
+for url, label in FORCE_BULLET_URLS:
+    match = next((item for item in all_items_flat if item.url == url), None)
+    if match and match.url not in used_urls:
+        bullets.append(bullet(label, match))
+        used_urls.add(match.url)
+
 if ia_salud_laboratorios:
     bullets.append(bullet("IA en salud/laboratorios", ia_salud_laboratorios[0]))
 if sector_privado:
