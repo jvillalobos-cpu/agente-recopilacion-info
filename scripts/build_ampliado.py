@@ -107,7 +107,7 @@ for i, nota in enumerate(nota_principal):
 # Notas que el usuario pidio explicitamente destacar en el resumen ejecutivo,
 # ademas de las automaticas (no se sacan de su categoria de origen).
 FORCE_BULLET_URLS = [
-    ("https://lnkd.in/p/dX4pfHKR", "Movimiento directo de competencia"),
+    ("https://lnkd.in/p/gCPrt4wX", "Movimiento directo de competencia"),
     ("https://www.instagram.com/share/EOYDv5vjC", "Expansión de competencia local"),
     ("https://www.eluniversal.com.mx/nacion/diputados-avalan-en-comision-reforma-para-regular-seguros-de-gastos-medicos-mayores-pasa-al-pleno/", "Agenda regulatoria"),
 ]
