@@ -1078,6 +1078,17 @@
       "source_domain": "unotv.com",
       "category": "sector_publico_salud",
       "published_date": "2026-12-13"
+    },
+    {
+      "entity_name": "Epic Systems Corporation",
+      "entity_type": "fuente_curada",
+      "platform": "Cobertura de prensa",
+      "title": "HHS investiga a Epic Systems por posible bloqueo de informacion de salud (information blocking)",
+      "content": "STAT News reporto el 22 de diciembre de 2026 que la Oficina del Inspector General de HHS (OIG) abrio una nueva ronda de indagatorias sobre si Epic Systems incurrio en bloqueo de informacion (impedir a pacientes y desarrolladores de tecnologia acceder o usar informacion de salud), con escrutinio paralelo de la FTC y la Fiscalia General de Texas; bajo la Cures Act, una violacion puede conllevar multas de hasta 1 millon de dolares por infraccion.",
+      "url": "https://statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech",
+      "source_domain": "statnews.com",
+      "category": "ia_salud_laboratorios",
+      "published_date": "2026-12-22"
     }
   ]
 }
