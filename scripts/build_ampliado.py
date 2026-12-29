@@ -62,6 +62,7 @@ if reference_date.year == 2026 and reference_date.month == 11:
 elif reference_date.year == 2026 and reference_date.month == 12:
     PIN_AS_NOTA_PRINCIPAL_URLS = [
         "https://lnkd.in/p/gGz-Qdcz",
+        "https://www.trece.health/",
     ]
 
 nota_principal = []
