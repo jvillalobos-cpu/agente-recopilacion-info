@@ -1095,7 +1095,7 @@
       "entity_type": "fuente_curada",
       "platform": "Sitio oficial (trece.health)",
       "title": "trece health: plataforma mexicana de intermediacion de laboratorio con expediente clinico y copiloto de IA",
-      "content": "trece health (TRECE HEALTH S.A.P.I. DE C.V., sistema TRECE EHR 1.0 registrado en SIRES/DGIS el 30/10/2026) opera en Mexico como plataforma de enrutamiento digital de ordenes de laboratorio (resultados codificados en LOINC directo al expediente) y software clinico con modelo freemium para medicos/clinicas; su expediente integra labs, biomarcadores, notas SOAP y documentos, con IA para transcribir consultas (Escriba), un copiloto clinico que analiza resultados en contexto y calcula scores de riesgo, y un conector MCP de solo lectura para exponer el expediente a asistentes de IA externos (Claude, ChatGPT) bajo permisos granulares.",
+      "content": "trece health (razon social TRECE HEALTH SAPI de CV, sistema TRECE EHR version 1.0, registrado en SIRES/DGIS el 30 de octubre de 2026) opera en Mexico como plataforma de enrutamiento digital de ordenes de laboratorio (resultados codificados en LOINC directo al expediente) y software clinico con modelo freemium para medicos y clinicas; su expediente integra labs, biomarcadores, notas SOAP y documentos, con IA para transcribir consultas (Escriba), un copiloto clinico que analiza resultados en contexto y calcula scores de riesgo, y un conector MCP de solo lectura para exponer el expediente a asistentes de IA externos (Claude, ChatGPT) bajo permisos granulares.",
       "url": "https://www.trece.health/",
       "source_domain": "trece.health",
       "category": "ia_salud_laboratorios",

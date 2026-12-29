@@ -46,7 +46,8 @@ def format_date_es(date: datetime.date) -> str:
 # la mitad).
 _NON_SENTENCE_ENDINGS = (
     "dr", "dra", "sr", "sra", "srita", "lic", "ing", "mtro", "mtra",
-    "etc", "no", "núm", "num", "art", "ee.uu", "vs", "cd", "av", "blvd",
+    "etc", "no", "núm", "num", "art", "eeuu", "vs", "cd", "av", "blvd",
+    "sa", "sapi", "sc", "ac", "rl", "spr", "cv",
 )
 
 
@@ -64,7 +65,7 @@ def summarize_content(content: str, max_sentences: int = 1, max_chars: int = 180
     buffer = ""
     for part in raw_parts:
         buffer = f"{buffer}. {part}" if buffer else part
-        last_word = buffer.rstrip(".").split()[-1].lower() if buffer.split() else ""
+        last_word = buffer.split()[-1].lower().replace(".", "") if buffer.split() else ""
         if last_word in _NON_SENTENCE_ENDINGS:
             continue
         sentences.append(buffer.strip())
