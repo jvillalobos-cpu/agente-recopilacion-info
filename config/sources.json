@@ -87,7 +87,8 @@
     "cronica.com.mx",
     "publimetro.com.mx",
     "unotv.com",
-    "statnews.com"
+    "statnews.com",
+    "trece.health"
   ],
   "sources_by_tier": {
     "macro_internacional": [
@@ -109,7 +110,8 @@
       { "name": "La Crónica de Hoy", "domain": "cronica.com.mx" },
       { "name": "Publimetro México", "domain": "publimetro.com.mx" },
       { "name": "UnoTV", "domain": "unotv.com" },
-      { "name": "STAT News", "domain": "statnews.com" }
+      { "name": "STAT News", "domain": "statnews.com" },
+      { "name": "trece health (sitio oficial)", "domain": "trece.health" }
     ],
     "nacional_mexico": [
       { "name": "Presidencia de la República (versión estenográfica de la mañanera; bloque de salud/IMSS/ISSSTE/IMSS-Bienestar, habitualmente los martes)", "domain": "gob.mx" },
