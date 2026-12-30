@@ -1100,6 +1100,17 @@
       "source_domain": "trece.health",
       "category": "ia_salud_laboratorios",
       "published_date": "2026-12-29"
+    },
+    {
+      "entity_name": "Secretaría de Salud de Baja California",
+      "entity_type": "fuente_curada",
+      "platform": "Comunicado oficial",
+      "title": "OPS acompana feria de salud en Baja California para personas migrantes por el Dia Internacional del Migrante",
+      "content": "La OPS/OMS reporto el 18 de diciembre de 2026 que acompano a la Secretaria de Salud de Baja California en una feria de salud en Tijuana por el Dia Internacional del Migrante, enfocada en acceso a servicios de salud y atencion integral para personas en contexto de movilidad.",
+      "url": "https://www.paho.org/es/noticias/18-12-2026-feria-salud-baja-california-para-promover-salud-personas-migrantes",
+      "source_domain": "paho.org",
+      "category": "sector_publico_salud",
+      "published_date": "2026-12-18"
     }
   ]
 }
